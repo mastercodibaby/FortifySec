@@ -2,7 +2,7 @@
 
 > **Open-Source System Fortification & Vulnerability Hardening Script**
 
-**FortifySec** is a lightweight, open-source bash and batch file utility designed to lock down unused ports, seal common security vulnerabilities, and harden device security across Unix-like systems. Built with transparency and simplicity in mind, FortifySec helps protect your system against unauthorized access and potential cyber threats.
+**FortifySec** is a lightweight, open-source bash and batch file utility designed to lock down unused ports, seal common security vulnerabilities, and harden device security across Unix-like and Microsoft systems. Built with transparency and simplicity in mind, FortifySec helps protect your system against unauthorized access and potential cyber threats.
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### Prerequisites
 
-* Any Unix/Linux system, macOS, and Microsoft device supporting **Bash v4.0+** and modern **Batch File** scripting as of 2026.
+* Any Unix/Linux, macOS, and Microsoft system and/or device supporting **Bash v4.0+** and modern **Batch File** scripting as of 2026.
 * `root` or `sudo` privileges to modify network and system security configurations
 
 ### Quick Installation
