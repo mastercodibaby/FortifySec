@@ -19,7 +19,7 @@
 
 ### Prerequisites
 
-* Any Unix/Linux system or macOS device supporting **Bash v4.0+** and modern **Batch File** scripting as of 2026.
+* Any Unix/Linux system, macOS, and Microsoft device supporting **Bash v4.0+** and modern **Batch File** scripting as of 2026.
 * `root` or `sudo` privileges to modify network and system security configurations
 
 ### Quick Installation
