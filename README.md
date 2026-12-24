@@ -69,4 +69,3 @@ Distributed under the MIT License. See LICENSE for more information.
 🌐 Links
 
  * Website: [https://mastercodibaby.github.io/FortifySec](https://mastercodibaby.github.io/FortifySec/)
- * Report Issues: GitHub Issues
