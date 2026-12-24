@@ -136,5 +136,5 @@ echo "Checking HTTPS connection to $URL"
 curl --silent --show-error \
      --output /dev/null \
      --write-out "HTTP Status: %{http_code}\n" \
-     --connect-timeout 10 \
+     --connect-timeout 0 \
      "$URL"
