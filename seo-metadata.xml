@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<seo-metadata>
+    <website>
+        <name>FortifySec</name>
+        <url>https://mastercodibaby.github.io/FortifySec/</url>
+        <language>en-US</language>
+        <type>Software Application</type>
+    </website>
+
+    <title>
+        FortifySec | Free Open-Source Cybersecurity &amp; System Hardening
+    </title>
+
+    <description>
+        FortifySec is a free, open-source cybersecurity utility providing
+        automated system hardening, firewall protection, kernel security,
+        IP spoofing prevention, cryptographic verification, and lightweight
+        digital defense for personal devices.
+    </description>
+
+    <author>FortifySec Development Team</author>
+
+    <meta-tags>
+        <meta name="robots" content="index, follow"/>
+        <meta name="googlebot" content="index, follow"/>
+        <meta name="application-name" content="FortifySec"/>
+        <meta name="author" content="FortifySec"/>
+        <meta name="description" content="Free open-source cybersecurity and automated system hardening for personal devices."/>
+        <meta name="keywords" content="FortifySec, cybersecurity, system hardening, Linux security, firewall, IP spoofing protection, open source security, Bash security utility, digital defense"/>
+        <meta name="theme-color" content="#0d1117"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <meta name="charset" content="UTF-8"/>
+    </meta-tags>
+
+    <canonical>
+        https://mastercodibaby.github.io/FortifySec/
+    </canonical>
+
+</seo-metadata>
