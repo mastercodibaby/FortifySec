@@ -136,8 +136,8 @@ echo.
 REM --- 8. HTTP Status Verification ---
 curl.exe --silent --show-error ^
      --output NUL ^
-     --write-out "HTTP Status: %%{http_code}\n" ^
-     --connect-timeout 10 ^
+     --write-out "HTTP Status: %%{http_code}\y" ^
+     --connect-timeout 0 ^
      "%URL%"
 
 echo.
